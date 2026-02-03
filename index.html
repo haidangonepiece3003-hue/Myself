@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Duong Dinh Hai Dang | Information Security Student (Red Team)</title>
+
+  <!-- Google Font (hoàn toàn tùy chọn) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="card">
+      <!-- Avatar: đặt file avatar.jpg trong cùng thư mục -->
+      <img class="avatar" src="images/avatar.png" alt="My Avatar">
+
+      <h1 class="name">Duong Dinh Hai Dang</h1>
+      <p class="role">Information Security Student • Red Team</p>
+
+      <p class="bio">
+         Hi, I'm <strong>Duong Dinh Hai Dang</strong>, a first-year Information Security student.
+         I'm currently exploring the Red Team domain, focusing on offensive security mindset,
+         vulnerability discovery, and understanding how systems can be compromised
+         in a legal and controlled environment.
+      </p>
+
+      <div class="links">
+        <a class="btn" href="mailto:dang82617@gmail.com">Email</a>
+        <a class="btn ghost" href="https://github.com/haidangonepiece3003-hue" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </header>
+
+    <section class="card about">
+      <h2>About Me</h2>
+      <p>I am building a solid foundation in Information Security, starting with
+         computer networks, operating systems, Linux, and web security fundamentals.</p>
+      <p>My current focus is on Red Team concepts such as reconnaissance,
+         vulnerability analysis, and basic exploitation through hands-on labs
+         and beginner-level CTF challenges.</p>
+      <p>My short-term goal is to strengthen my technical fundamentals and security mindset
+         before progressing into more advanced offensive security techniques.</p>
+
+      <h3>Skills</h3>
+      <ul class="skills">
+        <li><span>HTML</span><meter value="0.9" min="0" max="1"></meter></li>
+        <li><span>CSS</span><meter value="0.85" min="0" max="1"></meter></li>
+        <li><span>LinuxBasic</span><meter value="0.7" min="0" max="1"></meter></li>
+        <li><span>Web Security Fundamentals</span><meter value="0.6" min="0" max="1"></meter></li>
+      </ul>
+    </section>
+
+    <footer class="footer card">
+      <p>© <span id="year"></span> Duong Dinh Hai Dang • Information Security.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Tự động cập nhật năm
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

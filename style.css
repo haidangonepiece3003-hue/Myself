@@ -1,0 +1,139 @@
+:root{
+  /* Palette dark mode */
+  --bg: #0b0f14;
+  --panel: rgba(255,255,255,0.03);
+  --muted: #9aa5b1;
+  --accent: #7c5cff; /* màu nhấn */
+  --glass: rgba(255,255,255,0.04);
+  --text: #e6eef6;
+  --card-radius: 14px;
+  --max-width: 880px;
+}
+
+/* Reset và font */
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{
+  margin:0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:
+    radial-gradient(800px 400px at 10% 10%, rgba(124,92,255,0.08), transparent 6%),
+    radial-gradient(600px 300px at 90% 90%, rgba(0,204,255,0.03), transparent 7%),
+    var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:36px 20px;
+}
+
+/* Bọc nội dung */
+.page{
+  max-width: 820px;
+  margin: 48px auto;
+  padding: 0 16px;
+}
+
+/* Card chung */
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid var(--glass);
+  border-radius:var(--card-radius);
+  padding:28px;
+  margin-bottom:18px;
+  box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+}
+
+/* Header (avatar + tên) */
+header.card{
+  text-align:center;
+  padding-top:56px;
+  padding-bottom:32px;
+}
+
+/* Ảnh đại diện tròn, căn giữa */
+.avatar{
+  width:120px;
+  height:120px;
+  object-fit:cover;       /* giữ tỉ lệ và cắt nếu cần */
+  border-radius:50%;      /* tạo hình tròn */
+  display:block;
+  margin: -24px auto 12px; /* đưa ảnh vượt lên trên card cho hiệu ứng hiện đại */
+  border: 4px solid rgba(255,255,255,0.06);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.6), 0 2px 10px rgba(124,92,255,0.08);
+  background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(0,0,0,0.05));
+}
+
+/* Tên và mô tả */
+.name{
+  margin:6px 0 4px;
+  font-size:1.6rem;
+  font-weight:700;
+  letter-spacing: -0.02em;
+}
+.role{
+  margin:0 0 12px;
+  color:var(--muted);
+  font-weight:600;
+  font-size:0.95rem;
+}
+.bio{
+  color:var(--muted);
+  margin:8px auto 18px;
+  max-width:720px;
+  line-height:1.5;
+}
+
+/* Nút liên hệ */
+.links{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:8px;
+}
+.btn{
+  background: linear-gradient(90deg, var(--accent), #4cc9f0 120%);
+  color:white;
+  padding:10px 14px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow: 0 6px 18px rgba(124,92,255,0.12);
+  transition: transform .14s ease, box-shadow .14s ease, opacity .14s ease;
+}
+.btn:hover{ transform: translateY(-3px); box-shadow: 0 18px 40px rgba(124,92,255,0.18) }
+.btn.ghost{
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color:var(--text);
+  box-shadow:none;
+}
+
+/* About và skills */
+.about h2{ margin-top:0 }
+.skills{ list-style:none; padding:0; margin:8px 0 0; display:grid; gap:10px }
+.skills li{ display:flex; align-items:center; gap:12px; color:var(--muted) }
+.skills span{ min-width:80px; font-weight:600; color:var(--text) }
+meter{
+  -webkit-appearance: none;
+  appearance: none;
+  width:100%;
+  height:10px;
+  border-radius:8px;
+  overflow:hidden;
+  background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border:1px solid rgba(255,255,255,0.03);
+}
+/* style cho meter trong các trình duyệt */
+meter::-webkit-meter-inner-element { border-radius:8px; background:transparent }
+meter::-webkit-meter-bar { background:transparent }
+
+/* footer */
+.footer{ text-align:center; color:var(--muted); font-size:0.9rem }
+
+/* Responsive */
+@media (max-width:600px){
+  .avatar{ width:120px; height:120px; margin-top:-60px }
+  .card{ padding:20px }
+  .name{ font-size:1.3rem }
+}
